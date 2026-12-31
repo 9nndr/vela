@@ -1,4 +1,4 @@
-//! All 12 lyrics sources + synchronized word/line/duet structures.
+//! All 12 lyrics sources from eXMusic + synchronized word/line/duet structures.
 
 use crate::json::Json;
 
