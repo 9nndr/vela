@@ -1,4 +1,4 @@
-//! Complete preferences covering player, appearance,
+//! Complete preferences covering eXMusic's PlayerPreferences, AppearancePreferences,
 //! and DataPreferences.
 
 use crate::json::Json;
