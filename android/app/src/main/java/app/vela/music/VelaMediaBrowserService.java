@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Android Auto & Android TV MediaBrowserService for Android Auto and Android TV.
+ * Android Auto & Android TV MediaBrowserService matching eXMusic's PlayerMediaBrowserService.
  */
 public class VelaMediaBrowserService extends MediaBrowserService {
     private static final String ROOT_ID = "vela_root";
