@@ -1,3 +1,5 @@
+// Build wiring only: repository declarations for the Android Gradle Plugin and its
+// dependencies. The app's own Gradle configuration is untouched.
 pluginManagement {
     repositories {
         google()
@@ -14,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Vela"
+rootProject.name = "vela-android"
 include(":app")
