@@ -2,7 +2,7 @@
 
 ## Completely New Structural Layout (Not a Fork)
 
-Whereas `the reference app` is a 17-module Kotlin/Gradle/Compose/Room/Media3 app, **Vela** cleanly isolates 100% of business logic, data modeling, storage, cryptography/deobfuscation, provider protocols, lyrics parsing, and audio DSP/queue math inside a **6-crate pure Rust workspace**:
+Whereas `eXMusic` is a 17-module Kotlin/Gradle/Compose/Room/Media3 app, **Vela** cleanly isolates 100% of business logic, data modeling, storage, cryptography/deobfuscation, provider protocols, lyrics parsing, and audio DSP/queue math inside a **6-crate pure Rust workspace**:
 
 ```
 vela-android/
