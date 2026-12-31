@@ -1,0 +1,15 @@
+[package]
+name = "vela-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+vela-domain = { workspace = true }
+vela-storage = { workspace = true }
+vela-cipher = { workspace = true }
+vela-providers = { workspace = true }
+vela-audio = { workspace = true }
