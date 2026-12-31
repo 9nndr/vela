@@ -141,7 +141,7 @@ pub fn parse_ttml(xml: &str) -> Vec<LyricSentence> {
         if !text.is_empty() {
             sentences.push(LyricSentence {
                 text,
-                start_ms,
+                start_ms: begin_ms,
                 end_ms: end_ms.max(begin_ms + 100),
                 words,
                 agent,
