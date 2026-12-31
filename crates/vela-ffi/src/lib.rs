@@ -186,8 +186,8 @@ pub fn dispatch_command(cmd_json: &str) -> String {
             }
         }
         "fetch_github_release" => {
-            let owner = req.get_str("owner").unwrap_or("");
-            let repo = req.get_str("repo").unwrap_or("");
+            let owner = req.get_str("owner").unwrap_or("exilonium");
+            let repo = req.get_str("repo").unwrap_or("eXMusic");
             let url = github_latest_release_url(owner, repo);
             match CurlTransport.get(&url) {
                 Ok(body) => {
