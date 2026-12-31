@@ -1,4 +1,4 @@
-//! All 14 relational entities of the v32 schema.
+//! All 14 relational entities mirroring eXMusic Room schema v32.
 
 use crate::json::Json;
 
