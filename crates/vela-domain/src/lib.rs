@@ -1,5 +1,5 @@
 //! Zero-dependency JSON helper + core domain entities, preferences, and enums
-//! covering the full v32 schema and settings surface.
+//! covering 100% of the eXMusic Room schema v32 and settings surface.
 
 pub mod json;
 pub mod models;
