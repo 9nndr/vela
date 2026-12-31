@@ -1,5 +1,5 @@
 //! Native Rust DSP parameters for Bass Boost (biquad low-shelf) and
-//! 7 PresetReverb room models matching Android `PresetReverb` and the app's reverb presets.
+//! 7 PresetReverb room models matching Android `PresetReverb` & eXMusic `PlayerPreferences.Reverb`.
 
 use vela_domain::ReverbPreset;
 
