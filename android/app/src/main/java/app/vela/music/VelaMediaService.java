@@ -10,7 +10,7 @@ import android.os.IBinder;
 
 /**
  * Foreground playback service ensuring background audio, sleep timer, and
- * media session survival for background playback.
+ * media session survival matching eXMusic's PlayerService behavior.
  */
 public class VelaMediaService extends Service {
     public static final String CHANNEL_ID = "vela_playback";
