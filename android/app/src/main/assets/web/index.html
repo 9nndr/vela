@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vela</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span>Vela</span>
+        <span class="badge-rust" id="engineBadge">RUST</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnStats" title="Stats for Nerds">⌘</button>
+        <button class="icon-btn" id="btnQueueOpen" title="Queue">≡</button>
+      </div>
+    </header>
+
+    <main class="content" id="viewRoot"></main>
+
+    <!-- Floating Miniplayer -->
+    <section class="miniplayer" id="miniplayer" aria-label="Now Playing Miniplayer">
+      <div class="mini-progress" id="miniProgress"></div>
+      <div class="mini-art" id="miniArt"></div>
+      <div class="mini-meta" id="miniOpen">
+        <div class="mini-title" id="miniTitle">Midnight Drift</div>
+        <div class="mini-artist" id="miniArtist">Luma • Obsidian Sessions</div>
+      </div>
+      <button class="icon-btn" id="miniLike" title="Like">♡</button>
+      <button class="play-pill" id="miniPlay" title="Play/Pause">▶</button>
+    </section>
+
+    <!-- Floating Dock Navigation -->
+    <nav class="dock" aria-label="Primary Navigation">
+      <button class="dock-btn active" data-tab="home"><span>⌂</span><small>Home</small></button>
+      <button class="dock-btn" data-tab="search"><span>⌕</span><small>Search</small></button>
+      <button class="dock-btn" data-tab="library"><span>▤</span><small>Library</small></button>
+      <button class="dock-btn" data-tab="lyrics"><span>♪</span><small>Lyrics</small></button>
+      <button class="dock-btn" data-tab="settings"><span>⚙</span><small>Settings</small></button>
+    </nav>
+  </div>
+
+  <!-- Expanded Player / Queue Modal Sheet -->
+  <div class="sheet-backdrop" id="sheetBackdrop">
+    <div class="sheet" id="sheetPanel">
+      <div class="sheet-grabber"></div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- Undo Snackbar -->
+  <div class="snackbar" id="snackbar">
+    <span id="snackText"></span>
+    <button id="snackAction">UNDO</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
