@@ -5,7 +5,7 @@
 
 ## Direction
 - **Identity:** Celestial obsidian studio glass — deep matte charcoal surfaces layered over slow-breathing album-tinted aurora gradients, never flat pitch-black boredom unless AMOLED mode is explicitly toggled.
-- **Cards:** Instead of standard Material 3 rectangles, uses sculpted pill geometry, asymmetric editorial "Quick Picks" hero deck, floating frosted dock navigation, tactile wave progress scrubbers, and spatial duet lyric typography.
+- **Distinct from eXMusic:** Replaces standard Material 3 rectangular cards with sculpted pill geometry, asymmetric editorial "Quick Picks" hero deck, floating frosted dock navigation, tactile wave progress scrubbers, and spatial duet lyric typography.
 
 ## Color Tokens
 - `--bg-void`: `#06070B` (AMOLED mode `#000000`)
