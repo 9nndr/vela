@@ -1,4 +1,4 @@
-//! Native Rust LRCLIB provider (search, get, duration-tolerance matcher).
+//! Native Rust port of eXMusic's `providers/lrclib` (search, get, duration-tolerance matcher).
 
 use crate::url_encode;
 use vela_domain::json::Json;
