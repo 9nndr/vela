@@ -1,40 +1,29 @@
-# Vela
+# Vela — Rust-First Android Music Streaming Client
 
-A music app for Android: a Rust core (`vela-domain`, `vela-storage`, `vela-cipher`,
-`vela-providers`, `vela-audio`, `vela-ffi`) behind a thin Java host and a self-contained
-web UI (`android/app/src/main/assets/web`), styled as **Obsidian Aurora**.
+A **brand-new, greenfield Rust + Android project** (not a fork of `eXMusic`) engineered with a completely different 6-crate workspace architecture and a new **Obsidian Aurora** design system, targeting full feature parity with `exilonium/eXMusic`.
 
-- Package: `app.vela.music`
-- Version: 1.0.0 (versionCode 1)
-- Min SDK 24, target SDK 35, arm64-v8a
-- Release APKs are built and signed by GitHub Actions (`.github/workflows/build.yml`)
-  and published as releases on this repo.
+## Workspace Architecture
 
-## Layout
-
-| Path | Purpose |
+| Crate | Purpose |
 |---|---|
-| `crates/vela-domain` | JSON engine, 14 schema-v32 entities, preferences, 12 lyrics sources |
-| `crates/vela-storage` | SQLite v32 DDL, offline cache manager, CSV playlist importer, backups |
-| `crates/vela-cipher` | Player-config validation, STS extraction, sig/n handling |
-| `crates/vela-providers` | InnerTube request builders, 12 lyrics sources, SponsorBlock, LRC/TTML parsing |
-| `crates/vela-audio` | Queue state machine, crossfade curves, normalization, skip-silence |
-| `crates/vela-ffi` | C-ABI + JNI bridge (`libvela_core.so`) |
-| `android/` | Android host app, resources, web UI assets |
+| `crates/vela-domain` | Zero-dependency JSON engine, all 14 eXMusic v32 entities, preferences, 12 lyrics source enums |
+| `crates/vela-storage` | Exact SQLite v32 DDL, LRU offline cache manager, Exportify/TuneMyMusic CSV importer, snapshot backup |
+| `crates/vela-cipher` | Native Rust `zemer-cipher` parity: config schema validator, STS extractor, sig/n ops, recovery policy |
+| `crates/vela-providers` | InnerTube fallback chain, 12 lyrics source URL builders, enhanced word-synced LRC parser, SponsorBlock (9 categories), GitHub updater |
+| `crates/vela-audio` | Queue state machine (play next, enqueue, remove/undo, repeat/shuffle), equal-power crossfade, normalization, skip-silence RMS, SponsorBlock skip trigger |
+| `crates/vela-ffi` | C-ABI JSON RPC bridge (`libvela_core.so`) |
 
-## Build
+## Build & Test
 
 ```bash
+# Run all unit tests across all 6 Rust crates
 cargo test --workspace
-cargo ndk -t arm64-v8a -o android/app/src/main/jniLibs build --release -p vela-ffi
-cd android && ./gradlew :app:assembleRelease
+
+# Build native ARM64 shared library for Android
+cargo build --release -p vela-ffi
 ```
 
-Signing material comes from `android/keystore.properties` (CI writes it from repository
-secrets); without it the release build is signed with the debug key.
-
-## Docs
-
+## Design System & Docs
+- [docs/replica-recon.md](docs/replica-recon.md)
 - [docs/architecture.md](docs/architecture.md)
-- [docs/features.md](docs/features.md)
 - [.interface-design/system.md](.interface-design/system.md)
