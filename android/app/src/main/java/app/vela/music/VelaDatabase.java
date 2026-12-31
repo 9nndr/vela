@@ -6,7 +6,7 @@ import android.database.sqlite.SQLiteOpenHelper;
 
 /**
  * Real on-device SQLite database hosting all 14 relational tables & indexes
- * matching the v32 schema.
+ * matching eXMusic Room schema v32.
  */
 public final class VelaDatabase extends SQLiteOpenHelper {
     public static final String DB_NAME = "vela_music.db";
