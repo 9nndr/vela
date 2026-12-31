@@ -1,4 +1,4 @@
-//! Native Rust KuGou provider (KuGou search + lyrics hash + Base64 decoder).
+//! Native Rust port of eXMusic's `providers/kugou` (KuGou search + lyrics hash + Base64 decoder).
 
 use crate::url_encode;
 use vela_domain::json::Json;
