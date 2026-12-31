@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 /**
- * Scheduled SQLite backup & retention manager for scheduled backups.
+ * Scheduled SQLite backup & retention manager matching eXMusic's AutoBackup.kt.
  */
 public final class VelaAutoBackup {
     private VelaAutoBackup() {}
