@@ -8,7 +8,7 @@ use std::fs;
 use std::path::Path;
 use vela_domain::{json::Json, Track, VelaError, VelaPreferences, VelaResult};
 
-/// Generates the complete SQLite schema matching all 14 tables & indexes of the v32 schema.
+/// Generates the complete SQLite schema matching all 14 tables & indexes from eXMusic v32.
 pub fn schema_v32_sql() -> &'static str {
     r#"
 CREATE TABLE IF NOT EXISTS Song (
