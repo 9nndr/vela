@@ -1,6 +1,6 @@
 //! All external API providers & parsers:
 //! - InnerTube (YouTube Music v1 endpoints + multi-client fallback chain)
-//! - All 12 lyrics sources (URL builders, priority resolver, state tracker)
+//! - All 12 eXMusic Lyrics Sources (URL builders, priority resolver, state tracker)
 //! - LRC / Enhanced Word-Sync (`<mm:ss.xx>`) / Apple Music TTML (duet + backing vocals) parser
 //! - SponsorBlock (all 9 categories, interval matching & auto-skip)
 //! - Piped Sync & GitHub Releases Updater
@@ -62,7 +62,7 @@ pub fn clean_artist(artist: &str) -> String {
         .to_string()
 }
 
-/// InnerTube client fallback chain for playback recovery.
+/// InnerTube client fallback chain matching eXMusic's playback recovery strategy.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum InnerTubeClient {
     AndroidMusic,
@@ -107,7 +107,7 @@ pub fn innertube_player_body(video_id: &str, client: InnerTubeClient, visitor_da
     Json::Obj(body)
 }
 
-/// Builds the exact request URL for any of the 12 lyrics sources for the app.
+/// Builds the exact request URL for any of the 12 lyrics sources from eXMusic.
 pub fn lyrics_source_url(
     source: LyricsSource,
     title: &str,
