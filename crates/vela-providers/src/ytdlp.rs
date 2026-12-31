@@ -1,4 +1,4 @@
-//! Fallback stream parser for yt-dlp style JSON responses.
+//! Native Rust port of eXMusic's `YouTubeDLResponse.kt` fallback stream parser.
 
 use vela_domain::{json::Json, FormatInfo};
 
