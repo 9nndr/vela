@@ -1,4 +1,4 @@
-//! Native Rust player-config and signature core:
+//! Native Rust port of eXMusic's `zemer-cipher` core:
 //! - Strict player_configs.json schema validation (v1 parity fixtures)
 //! - Signature timestamp (STS) extractor
 //! - Cipher operation transform pipeline (reverse, swap, slice)
